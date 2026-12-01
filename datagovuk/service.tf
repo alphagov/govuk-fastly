@@ -10,7 +10,7 @@ locals {
     for v in local.allowed_cidrs : format("\"%s\"/%s", split("/", v)[0], split("/", v)[1])
   ]
 
-  new_origin_envs = ["integration"]
+  new_origin_envs = ["integration", "staging"]
   new_origin_enabled = (
     contains(local.new_origin_envs, var.environment)
     && try(local.secrets.new_origin_hostname, null) != null

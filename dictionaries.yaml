@@ -1,11 +1,13 @@
 active_ab_tests:
   Example: true
   BankHolidaysTest: true
+  HmrcVideo: true
   PostalVoteVideo: true
   SearchFreshnessBoost: true
 ab_test_expiries:
   Example: 86400
   BankHolidaysTest: 86400
+  HmrcVideo: 86400
   PostalVoteVideo: 3456000
   SearchFreshnessBoost: 86400
 # AB test percentages
@@ -15,6 +17,10 @@ example_percentages:
 bankholidaystest_percentages:
   A: 99
   B: 1
+hmrcvideo_percentages:
+  A: 0
+  B: 0
+  Z: 100
 postalvotevideo_percentages:
   A: 50
   B: 50

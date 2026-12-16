@@ -623,8 +623,9 @@ resource "aws_glue_catalog_table" "bouncer" {
   }
 }
 
-# Configuration for transition lambda function that loads data from fastly logs
-# Athena databases and saves it back into S3
+# Configuration for Transition Lambda function that loads data from Fastly logs in Athena
+# and saved to S3. These are then loaded into Transition via a cronjob
+# to produce statistics.
 
 resource "aws_s3_bucket" "transition_fastly_logs" {
   bucket = "govuk-${var.govuk_environment}-transition-fastly-logs"

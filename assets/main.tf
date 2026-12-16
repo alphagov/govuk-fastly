@@ -11,7 +11,7 @@ terraform {
   required_providers {
     fastly = {
       source  = "fastly/fastly"
-      version = "10.5.0"
+      version = "10.6.0"
     }
   }
 }

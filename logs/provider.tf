@@ -6,6 +6,21 @@ terraform {
     }
   }
   required_version = "~> 1.17"
+
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "~> 6.28"
+    }
+    archive = {
+      source  = "hashicorp/archive"
+      version = "~> 2.7"
+    }
+    tfe = {
+      source  = "hashicorp/tfe"
+      version = "0.83.0"
+    }
+  }
 }
 
 provider "aws" {

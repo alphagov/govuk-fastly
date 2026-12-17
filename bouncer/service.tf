@@ -66,7 +66,7 @@ resource "fastly_service_vcl" "service" {
     action = "response"
     response {
       content      = "Too many requests"
-      content_type = "plain/text"
+      content_type = "text/plain"
       status       = 429
     }
   }

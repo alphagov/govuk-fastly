@@ -661,7 +661,7 @@ data "aws_iam_policy_document" "transition_downloader_policy" {
     effect = "Allow"
     actions = [
       "s3:GetObject",
-      "s3:ListObject"
+      "s3:ListObjects"
     ]
     resources = [
       aws_s3_bucket.transition_fastly_logs.arn,
